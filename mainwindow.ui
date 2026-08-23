@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>mainWindow</class>
+ <widget class="QMainWindow" name="mainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1212</width>
+    <height>725</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QLineEdit{
+    background:white;
+    color:black;
+    border:2px solid #1976D2;
+    border-radius:10px;
+    padding:8px;
+    font:24pt &quot;Segoe UI&quot;;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLineEdit" name="display">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>20</y>
+      <width>1141</width>
+      <height>121</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>24</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>0</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn7">
+    <property name="geometry">
+     <rect>
+      <x>70</x>
+      <y>180</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>7</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn4">
+    <property name="geometry">
+     <rect>
+      <x>70</x>
+      <y>280</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>4</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn6">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>280</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>6</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn1">
+    <property name="geometry">
+     <rect>
+      <x>70</x>
+      <y>380</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>1</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn8">
+    <property name="geometry">
+     <rect>
+      <x>260</x>
+      <y>180</y>
+      <width>81</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>8</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn5">
+    <property name="geometry">
+     <rect>
+      <x>260</x>
+      <y>280</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>5</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn2">
+    <property name="geometry">
+     <rect>
+      <x>260</x>
+      <y>380</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>2</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnMul">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>280</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>×</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnEqual">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>480</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>=</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn9">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>180</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>9</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnDiv">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>180</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>÷</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn3">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>380</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>3</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnSub">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>380</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>-</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn0">
+    <property name="geometry">
+     <rect>
+      <x>70</x>
+      <y>480</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>0</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnDot">
+    <property name="geometry">
+     <rect>
+      <x>260</x>
+      <y>480</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>.</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnAdd">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>480</y>
+      <width>91</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>+</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnClear">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>570</y>
+      <width>121</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton{
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font:18pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#1565C0;
+}
+
+QPushButton:pressed{
+    background:#0D47A1;
+}</string>
+    </property>
+    <property name="text">
+     <string>CLEAR</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1212</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
